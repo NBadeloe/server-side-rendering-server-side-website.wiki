@@ -9,6 +9,7 @@ op basis van deze info kon ik verder met het  indelen van de logica en welke tec
 -javascript bestand om data op te halen(het maken van routes, het aanspreken van de api, info ophalen/opslaan van api en het hosten van een port.)
 
 Ik ben vanuit het json bestand van de api voor mezelf gaan kijken welke gegevens nodig zijn voor een detail kaartje:
+
 `  <article>
      <img>
         <h2>naam</h2>
@@ -19,10 +20,12 @@ Ik ben vanuit het json bestand van de api voor mezelf gaan kijken welke gegevens
               voeding
             </p>
         </section>
-     </article>`
+     </article>
+`
 
 # Ontwerpen
 Voor het ontwerp heb ik eigenlijk 1 main component en de basis waar in dit komt. Ik heb mij meer gefocust op het design van de plant detail kaartje.
+
 
 
 # Bouwen
@@ -34,4 +37,6 @@ De leertaak was om de data te kunnnen renderen uit een api. Dit heb ik gedaan do
 
 Mijn userstory was om ervoor te zorgen dat de gebruiker t heb ik op de volgende manier in code verwerkt
 # Intergreren
+Het live zetten heb ik gedaan met cyclic door deze stappen uit te voeren:
+
 # Testen
