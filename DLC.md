@@ -25,6 +25,11 @@ Ik ben vanuit het json bestand van de api voor mezelf gaan kijken welke gegevens
 
 # Ontwerpen
 Voor het ontwerp heb ik eigenlijk 1 main component en de basis waar in dit komt. Ik heb mij meer gefocust op het design van de plant detail kaartje.
+![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/139d0fea-ee98-4aee-8299-af54eb5481c7)
+
+Verder heb ik de kleuren van de plantswap huisstijl meegenomen:
+
+![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/76d12203-f560-4fcc-a942-645a2996656f)
 
 
 
@@ -35,8 +40,14 @@ De leertaak was om de data te kunnnen renderen uit een api. Dit heb ik gedaan do
 * express(package waarmee het maken van routes naar pages makkelijker gaat)
 * ejs (template voor html)
 
-Mijn userstory was om ervoor te zorgen dat de gebruiker t heb ik op de volgende manier in code verwerkt
+Mijn userstory was "Als buurtbewoner wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje om te ruilen". Ik heb ik op de volgende manier in code verwerkt:
+
+[-Index.js (hierin stel ik de basis routes en de connectie met de API)](https://github.com/NBadeloe/server-side-rendering-server-side-website/blob/main/index.js)
+- index.ejs(Hier in heb ik de data van de api gerenderd in een loop. Dus elk plantje word per plant gerenderd in de index.ejs)
+![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/68b26c19-c609-457b-901f-1028e88751d6)
+
 # Intergreren
-Het live zetten heb ik gedaan met cyclic door deze stappen uit te voeren:
+Het live zetten gaat moeilijk ivm node errors. Om het toch makkelijk te laten zien heb ik er een gif van gemaakt:
+
 
 # Testen
