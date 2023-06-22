@@ -8,12 +8,14 @@ Ik ben eerst begonnen door te kijken naar de api voor de buurtcamous oost"
 ![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/11b2daba-dc99-4188-bfed-bbb4b3c8a66d)
 
 op basis van deze info kon ik verder met het  indelen van de logica en welke technieken ik hiervoor nodig heb:
+
 -homepage(ejs bestand om de gerenderde data te tonen, express voor de route verwerking, de REST Api om de data uit te halen)
+
 -javascript bestand om data op te halen(het maken van routes, het aanspreken van de api, info ophalen/opslaan van api en het hosten van een port.)
 
 Ik ben vanuit het json bestand van de api voor mezelf gaan kijken welke gegevens nodig zijn voor een detail kaartje:
 
-`  <article>
+```  <article>
      <img>
         <h2>naam</h2>
         <section>
@@ -24,7 +26,7 @@ Ik ben vanuit het json bestand van de api voor mezelf gaan kijken welke gegevens
             </p>
         </section>
      </article>
-`
+```
 
 # Ontwerpen
 Voor het ontwerp heb ik eigenlijk 1 main component en de basis waar in dit komt. Ik heb mij meer gefocust op het design van de plant detail kaartje.
@@ -50,7 +52,24 @@ Mijn userstory was "Als buurtbewoner wil ik kunnen zien welke stekjes momenteel 
 ![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/68b26c19-c609-457b-901f-1028e88751d6)
 
 # Intergreren
-Het live zetten gaat moeilijk ivm node errors. Om het toch makkelijk te laten zien heb ik er een gif van gemaakt:
+Het live zetten ging in het begin moeilijk maar is uiteindelijk gelukt. Ik heb 2 hosting websites gebruikt hiervoor
+
+## Vercel
+Om je project live te zetten op vercel moet je project in een api map zijn, dit omdat vercel alleen de bestanden pakt in de api folder. na dit uitgeprobeerd te hebben lukde het mij nogsteeds niet om het te deployen. daarnaast heb ik ook de node versie geupdrade naar v16 wat ook voor conflicten zorgde ivm de engine die toegvoeg moest worden in de package.json zodat vercel weet op wat voor versie jouw app draait. ik heel veel geprobeerd net als node/packages updaten en gespeeld met de structuur van de mappen(ivm de api folder voor vercel) waardoor alles rommelig is geworden.
+![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/de35b1da-5e9e-4678-b6bf-a7520e8671a3)
+
+### fix voor vercel
+Ik heb samen met een docent gekeken en er waren een aantal punten waardoor mijn code lokaal ook niet meer werkt:
+
+-node versie is v16 maar de engine wilt tussen de 14 en 15
+-[type module wordt niet meer support in node v16. dit moet uit de package.json gehaald worden](https://weekendprojects.dev/posts/fixing-syntaxerror-unexpected-token-export/)
+-import wordt niet gesupport
+-[node fetch was v3 maar moet v2 zijn ](https://stackoverflow.com/questions/70820079/error-err-require-esm-require-of-es-module-not-supported)
+-[bij node v16 moet je de path ophalen uit een npm package](https://flaviocopes.com/fix-dirname-not-defined-es-module-scope/)
 
 
 # Testen
+## Lighthouse test
+![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/571812c1-9bc6-4637-b09f-5e4a74e697e9)
+
+qua design heb ik bevonden dat de text buiten de kaartjes valt.
