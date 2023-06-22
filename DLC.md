@@ -50,6 +50,29 @@ Mijn userstory was "Als buurtbewoner wil ik kunnen zien welke stekjes momenteel 
 
 [- index.ejs(Hier in heb ik de data van de api gerenderd in een loop. Dus elk plantje word per plant gerenderd in de index.ejs)](https://github.com/NBadeloe/server-side-rendering-server-side-website/blob/main/views/index.ejs)
 ![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/68b26c19-c609-457b-901f-1028e88751d6)
+```ejs
+<article class="card">
+            <% if (stekje.fotos[0]) { %>
+                <img src="<%=stekje.fotos[0].original %>" width="<%=stekje.fotos[0].width%>"
+                height="<%= stekje.fotos[0].heigth %>" alt="stekje <%= stekje.naam %>">
+            <% }else{ %>
+                <!-- anders een placeholder -->
+                <img src="assets/plantIcon.png">
+            <% } %>
+            
+        <section class="card-detail">
+            <p>
+                <h2><%= stekje.naam %></h2>
+                <!-- Niet giftig<br>
+                na 3 weken verpotten<br>
+                in de lente 1 keer voeden<br> -->
+                <%= stekje.giftig %> <br>
+                <%= stekje.verpotten %><br>
+                <%= stekje.voeding %><br>
+            </p>
+        </section>               
+        </article>
+```
 
 # Intergreren
 Het live zetten ging in het begin moeilijk maar is uiteindelijk gelukt. Ik heb 2 hosting websites gebruikt hiervoor
