@@ -67,6 +67,9 @@ Ik heb samen met een docent gekeken en er waren een aantal punten waardoor mijn 
 -[node fetch was v3 maar moet v2 zijn ](https://stackoverflow.com/questions/70820079/error-err-require-esm-require-of-es-module-not-supported)
 -[bij node v16 moet je de path ophalen uit een npm package](https://flaviocopes.com/fix-dirname-not-defined-es-module-scope/)
 
+## cyclic
+Omdat cyclic voornamelijk gemaakt is voor javascript gebaseerde applicaties. Daarom ging het deployen in een keer goed.Een nadeel van cyclic is dat je maar 1 project gratis kan hosten
+
 
 # Testen
 ## Lighthouse test
