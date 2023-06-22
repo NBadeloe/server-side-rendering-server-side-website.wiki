@@ -49,7 +49,6 @@ Mijn userstory was "Als buurtbewoner wil ik kunnen zien welke stekjes momenteel 
 [-Index.js (hierin stel ik de basis routes en de connectie met de API)](https://github.com/NBadeloe/server-side-rendering-server-side-website/blob/main/index.js)
 
 [- index.ejs(Hier in heb ik de data van de api gerenderd in een loop. Dus elk plantje word per plant gerenderd in de index.ejs)](https://github.com/NBadeloe/server-side-rendering-server-side-website/blob/main/views/index.ejs)
-![image](https://github.com/NBadeloe/server-side-rendering-server-side-website/assets/48018083/68b26c19-c609-457b-901f-1028e88751d6)
 ```ejs
 <article class="card">
             <% if (stekje.fotos[0]) { %>
